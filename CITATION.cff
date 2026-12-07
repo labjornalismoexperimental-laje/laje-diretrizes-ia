@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Se usar ou adaptar esta skill, cite-a como abaixo."
+title: "Diretrizes de IA do LAJE: skill para assistentes de IA"
+version: 1.0.0
+date-released: 2026-12-07
+license: CC-BY-4.0
+repository-code: "https://github.com/labjornalismoexperimental-laje/laje-diretrizes-ia"
+authors:
+  - name: "LAJE – Laboratório de Jornalismo Experimental, Universidade Salvador (Unifacs)"
+  - given-names: Júlia
+    family-names: Ma
+  - given-names: Gustavo
+    family-names: Barreto
+  - given-names: Lucas
+    family-names: Cruz
+  - given-names: Alexandro
+    family-names: Mota
+keywords:
+  - inteligência artificial
+  - jornalismo
+  - diretrizes
+  - agent skills
+  - LGPD
+  - laboratório de inovação
